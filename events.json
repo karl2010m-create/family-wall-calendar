@@ -1,267 +1,6 @@
 {
- "updated": "2026-11-30T07:10:58-05:00",
+ "updated": "2026-12-01T07:11:09-05:00",
  "events": [
-  {
-   "date": "2026-11-01",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Daylight Saving Time ends",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-11-03",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Election Day",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-11-03",
-   "start": "08:00",
-   "end": "09:00",
-   "allDay": false,
-   "title": "Remote classes ",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-07",
-   "start": "10:30",
-   "end": "11:30",
-   "allDay": false,
-   "title": "Chase — violin class",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-07",
-   "start": "13:00",
-   "end": "14:00",
-   "allDay": false,
-   "title": "Chase — dentist visit",
-   "location": "Flushing, Queens, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-07",
-   "start": "15:00",
-   "end": "16:00",
-   "allDay": false,
-   "title": "Chase — eye appointment at Sur Eye Care",
-   "location": "74-02 Broadway, Jackson Heights, Queens, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-08",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-09",
-   "start": "08:00",
-   "end": "09:00",
-   "allDay": false,
-   "title": "婷生日",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-11",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "No school",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-11",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Veterans Day",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-11-12",
-   "start": "11:20",
-   "end": "11:45",
-   "allDay": false,
-   "title": "Chase school pickup (half day)",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-12",
-   "start": "18:15",
-   "end": "18:45",
-   "allDay": false,
-   "title": "Chase parent-teacher conference (Zoom)",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-14",
-   "start": "08:00",
-   "end": "09:00",
-   "allDay": false,
-   "title": "超生日",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-14",
-   "start": "16:00",
-   "end": "17:00",
-   "allDay": false,
-   "title": "Dentist appointment",
-   "location": "Dr. Lixian Liang, DDS, 198 Canal St, Ste 402, New York, NY 10013",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-15",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-21",
-   "start": "10:30",
-   "end": "11:30",
-   "allDay": false,
-   "title": "Dentist — Dr. Liang",
-   "location": "198 Canal St, Ste 402, New York, NY 10013",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-22",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-22",
-   "start": "10:00",
-   "end": "11:00",
-   "allDay": false,
-   "title": "wall calendar testing",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-22",
-   "start": "17:30",
-   "end": "19:30",
-   "allDay": false,
-   "title": "Seyse & Chase — dinner with Chase's classmate and parents",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-25",
-   "start": "14:15",
-   "end": "15:15",
-   "allDay": false,
-   "title": "Seyse — doctor appointment",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-25",
-   "start": "15:00",
-   "end": null,
-   "allDay": false,
-   "title": "Airbnb — Fulton 2BR",
-   "location": "Fulton, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-26",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Airbnb — Fulton 2BR",
-   "location": "Fulton, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-26",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Thanksgiving Day",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-11-26",
-   "start": "08:00",
-   "end": null,
-   "allDay": false,
-   "title": "No school",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-27",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Airbnb — Fulton 2BR",
-   "location": "Fulton, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-27",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Black Friday",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-11-27",
-   "start": null,
-   "end": "21:00",
-   "allDay": false,
-   "title": "No school",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-28",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Airbnb — Fulton 2BR",
-   "location": "Fulton, NY",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-11-29",
-   "start": null,
-   "end": "10:00",
-   "allDay": false,
-   "title": "Airbnb — Fulton 2BR",
-   "location": "Fulton, NY",
-   "calendar": "Karl"
-  },
   {
    "date": "2026-12-04",
    "start": "17:30",
@@ -558,6 +297,78 @@
    "title": "小胖生日",
    "location": "",
    "calendar": "Karl"
+  },
+  {
+   "date": "2027-03-08",
+   "start": "08:00",
+   "end": "09:00",
+   "allDay": false,
+   "title": "老爷生日",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-03-09",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-03-14",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Daylight Saving Time starts",
+   "location": "",
+   "calendar": "US holidays"
+  },
+  {
+   "date": "2027-03-15",
+   "start": "08:00",
+   "end": "09:00",
+   "allDay": false,
+   "title": "Calvin 生日",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-03-17",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "St. Patrick's Day",
+   "location": "",
+   "calendar": "US holidays"
+  },
+  {
+   "date": "2027-03-26",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-03-28",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Easter Sunday",
+   "location": "",
+   "calendar": "US holidays"
+  },
+  {
+   "date": "2027-03-29",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Easter Monday",
+   "location": "",
+   "calendar": "US holidays"
   }
  ]
 }
