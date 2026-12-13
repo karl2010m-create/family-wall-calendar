@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:11:55-05:00",
+ "updated": "2026-12-13T07:11:48-05:00",
  "events": [
   {
    "date": "2026-12-04",
@@ -97,15 +97,6 @@
    "end": null,
    "allDay": true,
    "title": "Lukas in NYC",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-24",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Drive to Syracuse — pick up Lukas",
    "location": "",
    "calendar": "Karl"
   },
