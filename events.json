@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:11:01-05:00",
+ "updated": "2026-12-17T07:11:53-05:00",
  "events": [
   {
    "date": "2026-12-04",
@@ -57,11 +57,11 @@
   },
   {
    "date": "2026-12-17",
-   "start": "19:00",
-   "end": "20:30",
+   "start": "18:00",
+   "end": "20:00",
    "allDay": false,
-   "title": "Hotpot with Dave",
-   "location": "",
+   "title": "Hotpot with Dave — Happy Lamb",
+   "location": "Happy Lamb Hot Pot, 136-59 37th Ave, Flushing, NY 11354",
    "calendar": "Karl"
   },
   {
