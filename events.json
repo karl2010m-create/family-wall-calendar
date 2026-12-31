@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:11:00-05:00",
+ "updated": "2026-12-31T07:11:05-05:00",
  "events": [
   {
    "date": "2026-12-04",
@@ -484,6 +484,15 @@
    "end": null,
    "allDay": true,
    "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-02-19",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Rock Thelemaque birthday",
    "location": "",
    "calendar": "Karl"
   },
