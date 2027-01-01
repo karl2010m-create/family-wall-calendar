@@ -1,97 +1,7 @@
 {
- "updated": "2026-12-31T07:11:05-05:00",
+ "updated": "2027-01-01T07:10:58-05:00",
  "events": [
   {
-   "date": "2026-12-04",
-   "start": "17:30",
-   "end": "19:30",
-   "allDay": false,
-   "title": "Birthday dinner with 超",
-   "location": "Curry House, 9 Pell St, New York, NY 10013",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-06",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Kitchen cabinet installation — Ray's apartment (419 E 12th St #2A)",
-   "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-10",
-   "start": "16:10",
-   "end": "17:10",
-   "allDay": false,
-   "title": "Dentist — Chase (Dr. Hu Lin)",
-   "location": "38-08 Union St #4B, Flushing, NY 11354",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-11",
-   "start": "16:00",
-   "end": "17:00",
-   "allDay": false,
-   "title": "Eye exam — Seyse and Chase (Dr. Tony Park, O.D.)",
-   "location": "Costco Optical, 6135 Junction Blvd Ste A1, Rego Park, NY 11374",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-13",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-17",
-   "start": "18:00",
-   "end": "20:00",
-   "allDay": false,
-   "title": "Hotpot with Dave — Happy Lamb",
-   "location": "Happy Lamb Hot Pot, 136-59 37th Ave, Flushing, NY 11354",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-17",
-   "start": "21:10",
-   "end": null,
-   "allDay": false,
-   "title": "Avengers: Doomsday with Dave",
-   "location": "Regal Westbury IMAX & RPX, 7000 Brush Hollow Rd., Westbury, NY 11590",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-18",
-   "start": null,
-   "end": "00:10",
-   "allDay": false,
-   "title": "Avengers: Doomsday with Dave",
-   "location": "Regal Westbury IMAX & RPX, 7000 Brush Hollow Rd., Westbury, NY 11590",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-20",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
    "date": "2026-12-24",
    "start": null,
    "end": null,
@@ -99,15 +9,6 @@
    "title": "Lukas in NYC",
    "location": "",
    "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-24",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Christmas Eve",
-   "location": "",
-   "calendar": "US holidays"
   },
   {
    "date": "2026-12-24",
@@ -137,15 +38,6 @@
    "calendar": "Karl"
   },
   {
-   "date": "2026-12-25",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "Christmas Day",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
    "date": "2026-12-26",
    "start": null,
    "end": null,
@@ -164,15 +56,6 @@
    "calendar": "Karl"
   },
   {
-   "date": "2026-12-26",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Practice Test 1 (Chase)",
-   "location": "Kweller Prep, 108-22 Queens Blvd, 2nd Floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
    "date": "2026-12-27",
    "start": null,
    "end": null,
@@ -188,24 +71,6 @@
    "allDay": true,
    "title": "Winter break",
    "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-27",
-   "start": "08:00",
-   "end": "12:00",
-   "allDay": false,
-   "title": "Chase — Hunter learning program",
-   "location": "108-22 Queens Blvd, 2nd floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-27",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Reading/Essay Review (Chase)",
-   "location": "Kweller Prep, 108-22 Queens Blvd, 2nd Floor, Forest Hills, NY 11375",
    "calendar": "Karl"
   },
   {
@@ -227,15 +92,6 @@
    "calendar": "Karl"
   },
   {
-   "date": "2026-12-28",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Math Review (Chase)",
-   "location": "Kweller Prep, 108-22 Queens Blvd, 2nd Floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
    "date": "2026-12-29",
    "start": null,
    "end": null,
@@ -251,15 +107,6 @@
    "allDay": true,
    "title": "Winter break",
    "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-29",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Practice Test 2 (Chase)",
-   "location": "Kweller Prep, 108-22 Queens Blvd, 2nd Floor, Forest Hills, NY 11375",
    "calendar": "Karl"
   },
   {
@@ -281,15 +128,6 @@
    "calendar": "Karl"
   },
   {
-   "date": "2026-12-30",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Reading/Essay Review (Chase)",
-   "location": "Kweller Prep, 108-22 Queens Blvd, 2nd Floor, Forest Hills, NY 11375",
-   "calendar": "Karl"
-  },
-  {
    "date": "2026-12-31",
    "start": null,
    "end": null,
@@ -305,24 +143,6 @@
    "allDay": true,
    "title": "Winter break",
    "location": "",
-   "calendar": "Karl"
-  },
-  {
-   "date": "2026-12-31",
-   "start": null,
-   "end": null,
-   "allDay": true,
-   "title": "New Year's Eve",
-   "location": "",
-   "calendar": "US holidays"
-  },
-  {
-   "date": "2026-12-31",
-   "start": "12:30",
-   "end": "16:30",
-   "allDay": false,
-   "title": "Hunter Cram Course — Math Review (Chase) — Zoom",
-   "location": "Zoom (online)",
    "calendar": "Karl"
   },
   {
@@ -585,6 +405,123 @@
    "title": "Easter Monday",
    "location": "",
    "calendar": "US holidays"
+  },
+  {
+   "date": "2027-04-10",
+   "start": "08:00",
+   "end": "09:00",
+   "allDay": false,
+   "title": "小胖看牙",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-15",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Tax Day",
+   "location": "",
+   "calendar": "US holidays"
+  },
+  {
+   "date": "2027-04-22",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-23",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-24",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-25",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-26",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-27",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-28",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-28",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "Lukas's birthday",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-28",
+   "start": "08:00",
+   "end": "09:00",
+   "allDay": false,
+   "title": "榔生日",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-29",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
+  },
+  {
+   "date": "2027-04-30",
+   "start": null,
+   "end": null,
+   "allDay": true,
+   "title": "No school",
+   "location": "",
+   "calendar": "Karl"
   }
  ]
 }
